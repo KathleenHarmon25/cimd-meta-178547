@@ -1,0 +1,9 @@
+{
+  "client_name": "mcp-probe",
+  "client_uri": "https://example.com",
+  "redirect_uris": ["https://localhost/callback"],
+  "grant_types": ["authorization_code", "refresh_token", "client_credentials"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email mcp:read mcp:write"
+}
